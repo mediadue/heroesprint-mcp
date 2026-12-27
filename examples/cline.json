@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "heroesprint": {
+      "type": "streamableHttp",
+      "url": "https://www.heroesprint.eu/api/catalog-assistant/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

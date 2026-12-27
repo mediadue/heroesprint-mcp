@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "heroesprint": {
+      "type": "http",
+      "url": "https://www.heroesprint.eu/api/catalog-assistant/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "heroesprint",
+  "author": {
+    "name": "HeroesPrint",
+    "email": "info@heroesprint.eu",
+    "url": "https://www.heroesprint.eu/"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/mediadue/heroesprint-mcp",
+  "privacyPolicyUrl": "https://www.heroesprint.eu/en/privacy-policy.html",
+  "version": "0.1.0",
+  "description": "Compare print options, get quotes and prepare guest print orders with HeroesPrint.",
+  "homepage": "https://www.heroesprint.eu/en/order-with-your-ai-agent.html"
+}
